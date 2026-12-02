@@ -1,0 +1,27 @@
+# Java / Maven / Gradle
+target/
+build/
+out/
+*.class
+*.jar
+
+# Frontend / Node
+node_modules/
+dist/
+.angular/
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local secrets & logs
+.env
+.env.local
+application-local.properties
+*.log
+sample-logs/*.bin
+sample-logs/*.raw
+sample-logs/*.pcap
